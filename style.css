@@ -1,0 +1,117 @@
+/* --- CSS: Tema Wineberry & Timber Wolf (Lengkap & Fixed) --- */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap');
+
+/* Efek Scroll Halus Saat Menu Diklik */
+html {
+    scroll-behavior: smooth;
+}
+
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+}
+
+/* Background Timber Wolf yang hangat */
+body { 
+    background-color: #DBD7D2; 
+    color: #4D1A30; /* Teks dominan Wineberry */
+    min-height: 100vh; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    overflow-y: auto; 
+    position: relative; 
+}
+
+/* Efek Lampu Kelap-Kelip Wineberry */
+body::before { 
+    content: ""; 
+    position: fixed; 
+    top: 0; left: 0; right: 0; bottom: 0; 
+    pointer-events: none; 
+    border: 8px dashed #4D1A30; /* Warna Wineberry */
+    z-index: 999; 
+    animation: kelapKelip 1.2s infinite alternate; 
+}
+
+@keyframes kelapKelip { 
+    0% { border-color: #4D1A30; opacity: 0.3; } 
+    100% { border-color: #A03D5C; opacity: 0.9; } /* Kelap-kelip Wineberry cerah */
+}
+
+/* Navbar */
+.navbar { width: 100%; max-width: 1100px; display: flex; justify-content: flex-end; padding: 30px 40px; gap: 25px; }
+.navbar a { text-decoration: none; color: #4D1A30; font-weight: 700; border-bottom: 2px solid transparent; transition: 0.3s; }
+.navbar a:hover { border-bottom: 2px solid #4D1A30; }
+
+.nav-contact { 
+    background-color: #4D1A30; /* Tombol Contact Wineberry */
+    color: #ffffff !important; 
+    padding: 8px 22px; 
+    border-radius: 20px; 
+}
+
+/* Tombol Click Bottom Timbul (Kapsul) */
+.btn-click { 
+    display: inline-block; 
+    text-decoration: none; 
+    background-color: #A03D5C; /* Warna Wineberry terang untuk tombol */
+    color: #ffffff; 
+    font-weight: 700; 
+    padding: 12px 32px; 
+    border-radius: 30px; 
+    box-shadow: 0 4px 10px rgba(77, 26, 48, 0.3); 
+    transition: transform 0.2s, background 0.3s; 
+}
+.btn-click:hover { 
+    transform: translateY(-2px); 
+    background-color: #4D1A30; /* Jadi lebih gelap saat di-hover */
+}
+
+/* Grid & Foto Aktor */
+.main-content { width: 100%; max-width: 1100px; padding: 20px 40px; }
+.actors-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 40px; }
+.actor-image { 
+    width: 180px; height: 180px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    border: 5px solid #4D1A30; /* Border Foto Wineberry */
+    margin-bottom: 20px; 
+}
+
+/* Footer Biodata */
+.biodata-footer { 
+    width: 100%; 
+    background-color: #CFCBC7; /* Sedikit lebih gelap dari Timber Wolf */
+    padding: 60px 40px; 
+    border-top: 2px solid #4D1A30; 
+    display: flex; 
+    justify-content: center; 
+    color: #4D1A30;
+    margin-top: 50px;
+}
+.footer-container { width: 100%; max-width: 1100px; display: grid; grid-template-columns: 1fr 1.5fr 1fr 1fr; gap: 40px; position: relative; }
+.footer-col h4 { font-size: 1.1rem; font-weight: 800; margin-bottom: 20px; color: #4D1A30; }
+.footer-col p, .footer-col span { font-size: 0.9rem; color: #5A273C; margin-bottom: 5px; }
+
+/* Kodingan Khusus Foto Profil Aira Biar Mungil & Cantik */
+.foto-profil-aira {
+    width: 110px !important;
+    height: 110px !important;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #4D1A30;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.copyright {
+    grid-column: span 4;
+    text-align: center;
+    font-size: 0.8rem;
+    margin-top: 20px;
+    color: #4D1A30;
+    opacity: 0.7;
+}
